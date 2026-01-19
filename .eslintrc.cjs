@@ -13,6 +13,18 @@ module.exports = {
       files: ["cypress/e2e/**/*.{cy,spec}.{js,ts,jsx,tsx}"],
       extends: ["plugin:cypress/recommended"],
     },
+    {
+      files: ["src/components/__tests__/**.spec.{js,ts,jsx,tsx}"],
+      globals: {
+        test: "readonly",
+        expect: "readonly",
+        vi: "readonly",
+        describe: "readonly",
+        beforeEach: "readonly",
+        afterEach: "readonly",
+        it: "readonly",
+      },
+    },
   ],
   parserOptions: {
     ecmaVersion: "latest",
