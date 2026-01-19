@@ -42,6 +42,7 @@ export default defineStore("user", {
       await auth.signInWithEmailAndPassword(values.email, values.password);
 
       this.userLoggedIn = true;
+
       if (auth.currentUser) {
         this.updateCurrentUser(auth.currentUser);
       }
