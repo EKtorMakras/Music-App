@@ -12,7 +12,7 @@
 
     <div class="flex flex-nowrap gap-4 items-center">
       <!-- Play/Pause Button -->
-      <button type="button" @click.prevent="togglePlay">
+      <button type="button" @click.prevent="togglePlay" id="player-play-button">
         <i
           class="fa text-gray-500 text-xl"
           :class="{ 'fa-pause': isPlaying, 'fa-play': !isPlaying }"

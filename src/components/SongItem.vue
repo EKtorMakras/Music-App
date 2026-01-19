@@ -33,14 +33,18 @@ export default {
 <template>
   <li
     class="flex justify-between items-center p-3 pl-6 cursor-pointer transition duration-300 hover:bg-gray-50"
+    :id="`song-${song.docID}`"
   >
     <div>
       <router-link
         :to="{ name: 'song', params: { id: song.docId } }"
-        class="font-bold block text-gray-600"
-        >{{ song.modified_name }}
+        class="font-bold block text-gray-600 composition-name"
+      >
+        <span>{{ song.modified_name }}</span>
       </router-link>
-      <span class="text-gray-500 text-sm">{{ uploaderName }}</span>
+      <span class="text-gray-500 text-sm">
+        {{ uploaderName }}
+      </span>
     </div>
 
     <div class="text-gray-600 text-lg">
